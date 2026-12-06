@@ -9,7 +9,7 @@ Currently, two official plugins are available:
 
 ## React Compile
 
-The React Compiler is not enabled on thi template because of its impact on dev & build performances. To add it, see [thi documentation](https://react.dev/learn/react-compiler/installation).
+The React Compiler is not enabled on thi template because of its impact on dev & build performances. To add it, see [th documentation](https://react.dev/learn/react-compiler/installation).
 
 ## Expanding the ESLint configuration
 
